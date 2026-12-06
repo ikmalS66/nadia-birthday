@@ -22,7 +22,7 @@ section{position:relative;max-width:520px;margin:0 auto;padding:44px 18px 20px}
 :focus-visible{outline:3px solid var(--deep);outline-offset:3px}
 button{font-family:inherit}
 svg.i{display:inline-block}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -278,7 +278,7 @@ svg.i{display:inline-block}
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)};
-var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var reduce=false; /* always animate: this is a one-person gift */
 
 /* floating hearts and sparkles */
 var fl=$('#floaters'),sym=['♥','✦','♡','✧','♥'],cols=['#F6B8C6','#9DBBE8','#6C9BDB','#F6B8C6'];
